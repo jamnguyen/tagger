@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+
+# Where dev-build test songs live — never commit personal audio files or job state.
+music/*
+!music/.gitkeep
+
+*.log
+.DS_Store
